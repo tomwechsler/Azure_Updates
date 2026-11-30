@@ -1,3 +1,9 @@
+**Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027**  
+https://azure.microsoft.com/en-us/updates/?id=568586
+
+**[In preview] Public Preview: ECMP Nexthop**  
+https://azure.microsoft.com/en-us/updates/?id=582326
+
 **[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service**  
 https://azure.microsoft.com/en-us/updates/?id=581328
 
