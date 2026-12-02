@@ -1,3 +1,18 @@
+**Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central**  
+https://azure.microsoft.com/en-us/updates/?id=582307
+
+**[In preview] Public Preview: IPv6 support for Azure Storage**  
+https://azure.microsoft.com/en-us/updates/?id=582247
+
+**[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 - Azure Database for MySQL**  
+https://azure.microsoft.com/en-us/updates/?id=582067
+
+**[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale**  
+https://azure.microsoft.com/en-us/updates/?id=582195
+
+**[In preview] Public Preview: PITR Immutability**  
+https://azure.microsoft.com/en-us/updates/?id=582185
+
 **Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027**  
 https://azure.microsoft.com/en-us/updates/?id=568586
 
