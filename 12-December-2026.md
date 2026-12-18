@@ -1,3 +1,9 @@
+**[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2**  
+https://azure.microsoft.com/en-us/updates/?id=580100
+
+**[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal**  
+https://azure.microsoft.com/en-us/updates/?id=583252
+
 **[Launched] Generally Available: Terraform support for Azure HorizonDB**  
 https://azure.microsoft.com/en-us/updates/?id=578291
 
