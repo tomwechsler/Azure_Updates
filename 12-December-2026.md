@@ -1,3 +1,15 @@
+**In preview Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters**  
+https://azure.microsoft.com/en-us/updates/?id=571509
+
+**[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS**  
+https://azure.microsoft.com/en-us/updates/?id=583435
+
+**[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter**  
+https://azure.microsoft.com/en-us/updates/?id=583641
+
+**[Launched] Generally Available: Azure Databricks Private network gateway**  
+https://azure.microsoft.com/en-us/updates/?id=583590
+
 **[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2**  
 https://azure.microsoft.com/en-us/updates/?id=580100
 
