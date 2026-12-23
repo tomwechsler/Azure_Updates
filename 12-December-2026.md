@@ -1,3 +1,9 @@
+**[Launched] Generally Available: Vector data type support in tedious for Node.js**  
+https://azure.microsoft.com/en-us/updates/?id=583702
+
+**[Launched] Generally Available: Vector data type support in mssql-python**  
+https://azure.microsoft.com/en-us/updates/?id=583697
+
 **In preview Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters**  
 https://azure.microsoft.com/en-us/updates/?id=571509
 
